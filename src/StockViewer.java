@@ -1,22 +1,28 @@
-public class StockViewer implements Runnable{
-    String name;
-    Stock ownedStock;
+import assig2_2.StockServer;
 
-    public StockViewer(String name, String ownedStock){
+public class StockViewer implements Runnable{
+
+    private String name;
+    private assig2_2.StockServer.Stock stock;
+    private assig2_2.StockServer server;
+
+    public StockViewer(String name, assig2_2.StockServer server, StockServer.Stock stock){
         this.name = name;
-        this.ownedStock = ownedStock;
+        this.server = server;
+        this.stock = stock;
     }
 
     @Override
     public void run() {
-   int waitTime = (int) (Math.random() * 3001) + 1000;
         for (int i = 0; i < 10; i++) {
+            int waitTime = (int) (Math.random() * 2001) + 1000;
+            System.out.println("name: "+name+", "+  stock  + " Stock: "+ server.GetStock(stock) + " USD");
             try {
                 Thread.sleep(waitTime);
                 } catch (InterruptedException e) {
-
+                Thread.currentThread().interrupt();
+                return;
                 }
-            System.out.println("name: "+name+", "+ownedStock+": "+ownedStock.getPrice());
         }
     }
 }
