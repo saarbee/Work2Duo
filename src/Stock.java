@@ -1,5 +1,5 @@
 public class Stock {
-    int price;
+    double price;
     String name;
 
 
@@ -7,7 +7,8 @@ public class Stock {
         this.price = price;
         this.name = name;
     }
-    public int getPrice(){
+    public double getPrice(){
+        price = (int) (Math.random() * 301) + 100;
         return this.price;
     }
 }
