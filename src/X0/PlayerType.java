@@ -1,4 +1,5 @@
 package X0;
 
-public class PlayerType {
+public enum PlayerType {
+    X,O
 }
