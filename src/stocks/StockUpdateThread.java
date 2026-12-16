@@ -1,3 +1,5 @@
+package stocks;
+
 public class StockUpdateThread implements Runnable{
     private assig2_2.StockServer server;
 

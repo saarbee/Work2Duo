@@ -1,3 +1,5 @@
+package stocks;
+
 import assig2_2.StockServer;
 
 public class StockViewer implements Runnable{

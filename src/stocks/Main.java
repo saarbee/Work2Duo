@@ -1,4 +1,4 @@
-import assig2_2.StockServer;
+package stocks;
 
 public class Main {
     public static void main(String[] args) {
